@@ -1,0 +1,5 @@
+feature/.*: feature
+fix/.*: bug
+hotfix/.*: hotfix
+chore/.*: chore
+story/.*: story
